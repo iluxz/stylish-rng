@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>stylish-rng · a very very stylish random number generator</title>
+  <meta name="description" content="a very very stylish and decorated random number generator. Numbers fill the page and change constantly.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🎲</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- decorative layers -->
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="flash" id="flash" aria-hidden="true"></div>
+
+  <span class="side left" aria-hidden="true">entropy · chaos · digits · entropy · chaos · digits</span>
+  <span class="side right" aria-hidden="true">very stylish · very decorated · very random · very stylish</span>
+
+  <div class="stage">
+    <div class="frame">
+      <i class="cn tl" aria-hidden="true"></i>
+      <i class="cn tr" aria-hidden="true"></i>
+      <i class="cn bl" aria-hidden="true"></i>
+      <i class="cn br" aria-hidden="true"></i>
+
+      <header>
+        <div class="rule" aria-hidden="true"><span>◆</span></div>
+        <h1>Stylish&nbsp;RNG</h1>
+        <div class="sub">a very very stylish &amp; decorated random number generator</div>
+        <div class="rule flip" aria-hidden="true"><span>✦</span></div>
+      </header>
+
+      <main class="grid" id="grid" aria-label="constantly changing random digits"></main>
+
+      <footer>
+        <span class="hud" id="entropy">entropy 100.000%</span>
+        <span class="hud hint">click / space &mdash; reseed the void</span>
+        <span class="hud" id="counter">0 digits generated</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
